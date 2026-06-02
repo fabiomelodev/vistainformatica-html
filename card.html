@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vista Informática | Links de Atendimento Rápido</title>
+    <meta name="description"
+        content="Central de atendimento móvel da Vista Informática. Solicite orçamentos e fale com engenheiros de suporte imediatamente.">
+    <meta name="robots" content="noindex, follow">
+
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            lime: '#E0FD33',
+                            dark: '#0B0F1A',
+                            cardBg: '#0F172A',
+                            textSec: '#94A3B8',
+                            success: '#22C55E'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts & Font Awesome Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="bg-brand-dark text-white min-h-screen px-4 py-12 flex flex-col items-center">
+
+    <div class="w-full max-w-md mx-auto space-y-8 text-center">
+
+        <!-- Identity Branding Header -->
+        <div class="space-y-3">
+            <!-- <div
+                class="w-20 h-20 bg-brand-lime text-brand-dark rounded-2xl mx-auto flex items-center justify-center text-4xl font-black shadow-xl shadow-brand-lime/10">
+                V
+            </div>
+            <h1 class="text-2xl font-bold tracking-tight">Vista Informática</h1> -->
+            <a href="./index.html">
+                <img class="block mx-auto" width="160" src="./images/logo.png" />
+            </a>
+            <p class="text-xs text-brand-textSec max-w-xs mx-auto">Mais de 19 anos entregando soluções completas em TI e
+                manutenção especializada de alto nível.</p>
+        </div>
+
+        <!-- High-Contrast Link Buttons -->
+        <div class="space-y-4">
+
+            <a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer"
+                class="w-full p-4 bg-brand-lime text-brand-dark font-extrabold rounded-xl flex items-center justify-between transition-all group shadow-lg shadow-brand-lime/5 hover:scale-[1.02]">
+                <span class="flex items-center gap-3 text-sm">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> Suporte Imediato via WhatsApp
+                </span>
+                <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+            </a>
+
+            <a href="https://www.vistainformatica.com.br/#servicos"
+                class="w-full p-4 bg-brand-cardBg border border-white/5 text-white font-semibold rounded-xl flex items-center justify-between transition-all group hover:border-brand-lime/30">
+                <span class="flex items-center gap-3 text-sm">
+                    <i class="fa-solid fa-gears text-brand-lime"></i> Catálogo de Soluções B2B
+                </span>
+                <i
+                    class="fa-solid fa-chevron-right text-xs text-brand-textSec group-hover:translate-x-1 transition-transform"></i>
+            </a>
+
+            <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer"
+                class="w-full p-4 bg-brand-cardBg border border-white/5 text-white font-semibold rounded-xl flex items-center justify-between transition-all group hover:border-brand-lime/30">
+                <span class="flex items-center gap-3 text-sm">
+                    <i class="fa-solid fa-location-dot text-brand-lime"></i> Localização do Laboratório
+                </span>
+                <i
+                    class="fa-solid fa-chevron-right text-xs text-brand-textSec group-hover:translate-x-1 transition-transform"></i>
+            </a>
+
+        </div>
+
+        <!-- Rapid Lead-Capture Block -->
+        <div class="bg-brand-cardBg border border-white/5 rounded-2xl p-6 text-left space-y-4 shadow-xl">
+            <h2 class="text-xs font-bold uppercase tracking-wider text-brand-lime text-center">Abertura de Chamado
+                Rápido</h2>
+            <form action="#" method="POST" class="space-y-3 text-white">
+                <input type="text" placeholder="Seu Nome / Empresa" required
+                    class="w-full bg-brand-dark border border-white/10 rounded-lg px-3 py-2.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-brand-lime">
+                <input type="tel" placeholder="WhatsApp Corporativo" required
+                    class="w-full bg-brand-dark border border-white/10 rounded-lg px-3 py-2.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-brand-lime">
+                <textarea placeholder="Descreva brevemente o problema técnico..." rows="2" required
+                    class="w-full bg-brand-dark border border-white/10 rounded-lg px-3 py-2.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-brand-lime"></textarea>
+                <button type="submit"
+                    class="w-full bg-brand-lime text-brand-dark font-extrabold py-3 rounded-lg text-xs uppercase tracking-wider transition-all shadow-md">Disparar
+                    Orçamento urgente</button>
+            </form>
+        </div>
+
+        <!-- Branding Footer Note -->
+        <div class="text-[10px] text-brand-textSec pt-4">
+            <p>&copy; 2026 Vista Informática.</p>
+            <p>Desenvolvido por <a href="https://singletemas.com.br" target="_blank" rel="noopener noreferrer"
+                    class="text-white hover:text-brand-lime underline font-medium">Single Temas</a></p>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
